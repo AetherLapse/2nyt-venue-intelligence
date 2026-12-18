@@ -4,8 +4,8 @@ import logo from "@/assets/logo-2nyt.png";
 import { supabase } from "@/integrations/supabase/client";
 
 const DEMO_CREDENTIALS: Record<string, { email: string; password: string }> = {
-  admin: { email: "admin@2nyt.com", password: "admin2nyt" },
-  manager: { email: "manager@2nyt.com", password: "mgr2nyt" },
+  admin: { email: import.meta.env.VITE_DEMO_EMAIL || "", password: import.meta.env.VITE_DEMO_PASSWORD || "" },
+  manager: { email: import.meta.env.VITE_DEMO_EMAIL || "", password: import.meta.env.VITE_DEMO_PASSWORD || "" },
 };
 
 interface DemoLoginProps {
