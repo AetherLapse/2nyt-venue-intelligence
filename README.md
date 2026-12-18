@@ -57,4 +57,4 @@ public/     Static assets
 ## Author
 
 **Vinayak Raj** — Full Stack Developer / Software Engineer
-[LinkedIn](https://www.linkedin.com/in/vinayak-raj-dev/) · [SeekIT Cloud](https://seekit.cloud)
+[LinkedIn](https://www.linkedin.com/in/vinayak-raj-dev/) · [SeekIT Cloud](https://seekitcloud.in)
