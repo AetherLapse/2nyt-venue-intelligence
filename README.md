@@ -1,4 +1,6 @@
-# 2nyt Venue Intelligence
+<p align="center"><img src="venueiq-logo.png" alt="VenueIQ logo" width="160" /></p>
+
+# VenueIQ Venue Intelligence
 
 Multi-tenant venue intelligence platform built for **2nyt Entertainment**, a club in Wisconsin, US.
 
